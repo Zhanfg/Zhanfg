@@ -1,10 +1,10 @@
-<!-- public profile, reviewed against repository code/CI/config on 2026-10-07 -->
+<!-- public profile, rebuilt 2026-12-10; entries verified against repository state -->
 
 <p align="center">
   <img src="./assets/profile-banner.svg" alt="AXYMORRSEN — public work index" width="100%" />
 </p>
 
-I build Android/Linux systems, edge inference, device integrations and developer infrastructure. This page is an index of work that already has code, tests, tooling or reproducible engineering evidence; unfinished ideas are intentionally left out.
+I build Android/Linux systems, edge inference, device integrations and developer infrastructure. This page indexes work that already has code, tests, tooling or reproducible engineering evidence. Most development happens in private or closed environments; the repositories below are the public surface.
 
 ## INDEX / 01 — active systems
 
@@ -17,18 +17,18 @@ Offline semantic-prosodic voice conversion for edge devices. The repository cont
 <code>pre-alpha · M4</code>
 </td>
 <td width="50%" valign="top">
-<sub>ANDROID AGENT RUNTIME</sub><br>
-<strong><a href="https://github.com/Zhanfg/nova-agent">Nova</a></strong><br>
-Android agent runtime with provider adapters, tool schemas, browser/device/accessibility paths, bounded root execution, task scheduling, skills, memory and Android UI integration.<br><br>
-<code>Android · runtime</code>
+<sub>FIRMWARE RESEARCH</sub><br>
+<strong><a href="https://github.com/Zhanfg/ShuffleOS">ShuffleOS</a></strong><br>
+Independent firmware research for iPod shuffle 4G (A1373 / S5L8443): USB drag-and-drop music without iTunes, native playback of MP3, AAC, ALAC, WAV, AIFF, FLAC, Ogg Vorbis and Opus, gated on hardware profiling.<br><br>
+<code>S5L8443 · M1</code>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub>KERNELPATCH TOOLING</sub><br>
-<strong><a href="https://github.com/Zhanfg/PatchNest">PatchNest</a></strong><br>
-Consolidated KernelPatch user-space surface with CLI, module/WebUI and KPM paths. Each path has its own build or validation workflow and provenance record.<br><br>
-<code>CLI · module · KPM</code>
+<sub>LOCAL AI RUNTIME</sub><br>
+<strong><a href="https://github.com/Zhanfg/omni">OMNI</a></strong><br>
+Local-first multimodal REST runtime and stdio MCP adapter. No hosted service, no telemetry; account login stays with the official local clients it adapts.<br><br>
+<code>Rust · early alpha</code>
 </td>
 <td width="50%" valign="top">
 <sub>ANDROID NETWORKING</sub><br>
@@ -39,13 +39,13 @@ Rust-based Android congestion-control module with interface-aware policy applica
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub>DEVICE CONTROL PLANE</sub><br>
-<strong><a href="https://github.com/Zhanfg/OP13-FeatureLab">OP13 FeatureLab</a></strong><br>
-Clean-room control plane for guarded OnePlus 13 feature experiments: compatibility profiles, preflight capture, transactional mounts/properties, media-provider contracts, WebUI status and release gates.<br><br>
-<code>clean-room · guarded runtime</code>
+<sub>DEVELOPER INFRASTRUCTURE</sub><br>
+<strong><a href="https://github.com/Zhanfg/UpstreamRadar">UpstreamRadar</a></strong><br>
+Automated upstream inspection system with Python/Rust/C++ cores, conformance fixtures, scheduled reports, discovery and maintenance workflows.<br><br>
+<code>Python · Rust · C++</code>
 </td>
 <td width="50%" valign="top">
-<sub>DEVELOPER INFRASTRUCTURE</sub><br>
+<sub>MCP GATEWAY</sub><br>
 <strong><a href="https://github.com/Zhanfg/axymorrsen-infra-mcp">Axymorrsen Infra MCP</a></strong><br>
 Security-first MCP gateway with provider adapters, scoped OAuth/JWT authorization, safety modes, audit metadata, secret backends, remote/stdio bridging and release verification.<br><br>
 <code>MCP · infrastructure</code>
@@ -57,9 +57,9 @@ Security-first MCP gateway with provider adapters, scoped OAuth/JWT authorizatio
 
 | Surface | What is actually present |
 | --- | --- |
+| [OP13 FeatureLab](https://github.com/Zhanfg/OP13-FeatureLab) | Clean-room control plane for guarded OnePlus 13 feature experiments: compatibility profiles, preflight capture, transactional mounts/properties, media-provider contracts, WebUI status and release gates. |
 | [OnePlus13 CameraBoost](https://github.com/Zhanfg/OnePlus13-CameraBoost) | Official-source camera catalog, compatibility profiles, Android hook module, tests and guarded 10-bit still experiments. |
 | [OnePlus13 kernel](https://github.com/Zhanfg/OnePlus13-kernel) | OnePlus 13 OKI/kernel integration and build workspace. Build evidence exists; boot/device validation is still a separate gate. |
-| [UpstreamRadar](https://github.com/Zhanfg/UpstreamRadar) | Automated upstream inspection system with Python/Rust/C++ cores, conformance fixtures, scheduled reports, discovery and maintenance workflows. |
 
 ## INDEX / 03 — maintained downstreams
 
@@ -87,12 +87,12 @@ Modular wearable mechatronics: mechanics, embedded, control, digital twin and ev
 </tr>
 <tr>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/nullweave-lab">nullweave</a></strong><br>
-A deliberately sparse research namespace for runtime integrity, proof systems and matter-anchored computing.
+<strong><a href="https://github.com/Axymorrsen-Labs">Axymorrsen-Labs</a></strong><br>
+Campus community platform work （越州top）: Go API, Android client and web front end.
 </td>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/yuezhou-build">yuezhou-build</a></strong><br>
-Original field experiments plus clearly attributed upstream/reference forks.
+<strong><a href="https://axymorrsen.cc">axymorrsen.cc</a></strong><br>
+Project notes and long-form writing live on the site; this profile only indexes code.
 </td>
 </tr>
 </table>
