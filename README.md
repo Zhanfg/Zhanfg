@@ -6,6 +6,8 @@
 
 I build Android/Linux systems, edge inference, device integrations and developer infrastructure. This page indexes work that already has code, tests, tooling or reproducible engineering evidence. Most development happens in private or closed environments; the repositories below are the public surface.
 
+[Public technical evidence / 公开技术成果](PUBLIC-EVIDENCE.md) — releases, experiment records and CI verification.
+
 ## INDEX / 01 — active systems
 
 <table>
