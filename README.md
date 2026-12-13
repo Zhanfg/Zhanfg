@@ -8,6 +8,8 @@ I build Android/Linux systems, edge inference, device integrations and developer
 
 [Public technical evidence / 公开技术成果](PUBLIC-EVIDENCE.md) — releases, experiment records and CI verification.
 
+[Upstream open-source contributions / 上游开源贡献](UPSTREAM-CONTRIBUTIONS.md) — accepted and submitted changes to third-party projects.
+
 ## INDEX / 01 — active systems
 
 <table>
